@@ -1,16 +1,7 @@
-# vezinime
+<img src=".github/banner.jpg" alt="Vezinime: an animation exposure sheet with every cell empty" width="100%">
 
-A new Flutter project.
+# Vezinime
 
-## Getting Started
+A blank sheet for a Flutter app, with `flutter_hooks` and `hooks_riverpod` already in `pubspec.yaml`. The code is still the counter template and does not use the two packages yet.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+`flutter run` gives you the counter.
